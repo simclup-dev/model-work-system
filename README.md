@@ -67,7 +67,9 @@ Important operating rule:
 It is built around five rules:
 
 1. Give the model the right context at the start.
-2. Control context instead of letting one chat grow forever.
+2. Control context instead of letting one chat grow forever — and measure what that
+   actually buys ([evals/context-length](evals/context-length/README.md): rules held to ~390k
+   tokens once written to a decision log; resetting is a cost choice, not a quality one).
 3. Require verification instead of trusting confident output.
 4. Measure quality with explicit criteria.
 5. Capture durable lessons so the same mistakes do not repeat.
@@ -108,6 +110,7 @@ If one stage is weak, the later stages become noisy:
 - [prompts/fresh-reviewer.md](prompts/fresh-reviewer.md)
 - [prompts/new-session-starter.md](prompts/new-session-starter.md)
 - [eval-packs/coding-debugging-v1.md](eval-packs/coding-debugging-v1.md)
+- [evals/context-length/README.md](evals/context-length/README.md)
 
 ## Rollout order
 
